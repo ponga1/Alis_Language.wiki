@@ -1,5 +1,4 @@
-To do List
+Update Plan
 
-* replace 'fast' with 'speed' 
-* solve conflict between 'su(soft)' & 'su-(long,large)'
-* remove unused sounds like 'f' 'c' 
+* more words, unto 250 for now
+* standardise prefix & suffix 
